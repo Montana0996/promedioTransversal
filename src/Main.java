@@ -12,8 +12,16 @@ void main() {
     Double tarea = teclado.nextDouble();
 
     System.out.println("Ingrese la calificacion de la evaluacion: ");
-    Double Evaluacion = teclado.nextDouble();
+    Double evaluacion = teclado.nextDouble();
 
     System.out.println("Ingrese la calificacion del proyecto: ");
-    Double Proyecto = teclado.nextDouble();
+    Double proyecto = teclado.nextDouble();
+
+    //Calcular Promedio
+    Double promedio = (tarea+evaluacion+proyecto)/3;
+    System.out.println("El alumno" +nombre +"tiene un promedio de:" +promedio);
+
+
 }
+
+
